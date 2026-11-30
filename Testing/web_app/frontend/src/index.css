@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white text-apple-gray-900 antialiased;
+    font-feature-settings: 'kern' 1, 'liga' 1;
+  }
+
+  * {
+    @apply border-apple-gray-200;
+  }
+}
+
+@layer components {
+
+  /* Button Styles - Apple Inspired */
+  .btn-primary {
+    @apply bg-apple-blue hover:bg-blue-600 text-white font-medium py-3 px-8 rounded-apple transition-all duration-200 shadow-sm hover:shadow-apple disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply bg-white hover:bg-apple-gray-50 text-apple-gray-900 font-medium py-3 px-8 rounded-apple border border-apple-gray-200 transition-all duration-200 shadow-sm hover:shadow-apple;
+  }
+
+  /* Input Styles */
+  .input-field {
+    @apply w-full px-4 py-3 bg-apple-gray-50 border border-apple-gray-200 rounded-apple focus:ring-2 focus:ring-apple-blue focus:border-transparent focus:bg-white outline-none transition-all text-apple-gray-900 placeholder-apple-gray-400;
+  }
+
+  /* Card Styles */
+  .card {
+    @apply bg-white rounded-apple-lg shadow-apple p-8 border border-apple-gray-100;
+  }
+
+  .card-compact {
+    @apply bg-white rounded-apple shadow-sm p-6 border border-apple-gray-100;
+  }
+
+  /* Section Styles */
+  .section-title {
+    @apply text-3xl md:text-4xl font-semibold text-apple-gray-900 tracking-tight;
+  }
+
+  .section-subtitle {
+    @apply text-lg md:text-xl text-apple-gray-500 font-normal;
+  }
+
+  /* Badge Styles */
+  .badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium;
+  }
+
+  .badge-success {
+    @apply bg-green-50 text-green-700 border border-green-200;
+  }
+
+  .badge-warning {
+    @apply bg-yellow-50 text-yellow-700 border border-yellow-200;
+  }
+
+  .badge-error {
+    @apply bg-red-50 text-red-700 border border-red-200;
+  }
+
+  .badge-info {
+    @apply bg-blue-50 text-blue-700 border border-blue-200;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

@@ -1,0 +1,6 @@
+
+*.rar
+__pycache__/
+node_modules/
+~$*
+config.bat
